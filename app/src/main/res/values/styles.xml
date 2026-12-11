@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorAccent">#FFFFFF</item>
+        <item name="android:colorControlHighlight">#33FFFFFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#737373</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="CalcKey" parent="@android:style/Widget.Material.Button">
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:background">@drawable/bg_number</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <style name="CalcKey.Number" parent="CalcKey">
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="CalcKey.Function" parent="CalcKey">
+        <item name="android:background">@drawable/bg_function</item>
+        <item name="android:textColor">#A6A6A6</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="CalcKey.Operator" parent="CalcKey">
+        <item name="android:background">@drawable/bg_operator</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="CalcKey.Equals" parent="CalcKey">
+        <item name="android:background">@drawable/bg_equals</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Display.Expression" parent="@android:style/TextAppearance.Material.Widget.TextView">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">48sp</item>
+    </style>
+
+    <style name="Display.Preview" parent="@android:style/TextAppearance.Material.Widget.TextView">
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">#737373</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+</resources>
